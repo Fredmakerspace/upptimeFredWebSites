@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 35,
-    "timeDay": 0,
+    "time": 34,
+    "timeDay": 18,
     "timeWeek": 28,
-    "timeMonth": 36,
-    "timeYear": 35,
+    "timeMonth": 34,
+    "timeYear": 34,
     "dailyMinutesDown": {
       "2026-10-14": 27
     }
@@ -31,8 +31,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 37,
-    "timeDay": 0,
-    "timeWeek": 32,
+    "timeDay": 31,
+    "timeWeek": 34,
     "timeMonth": 36,
     "timeYear": 37,
     "dailyMinutesDown": {
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 272,
-    "timeDay": 0,
-    "timeWeek": 276,
+    "time": 268,
+    "timeDay": 145,
+    "timeWeek": 287,
     "timeMonth": 307,
-    "timeYear": 272,
+    "timeYear": 268,
     "dailyMinutesDown": {
       "2026-10-14": 26
     }
@@ -65,14 +65,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/outlook.office.com.ico",
     "slug": "fred-mail-outlook-mail",
     "status": "down",
-    "uptime": "99.96%",
+    "uptime": "99.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.96%",
+    "uptimeYear": "99.97%",
     "time": 74,
-    "timeDay": 0,
-    "timeWeek": 83,
+    "timeDay": 76,
+    "timeWeek": 81,
     "timeMonth": 77,
     "timeYear": 74,
     "dailyMinutesDown": {
@@ -90,11 +90,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 108,
-    "timeDay": 0,
-    "timeWeek": 129,
-    "timeMonth": 101,
-    "timeYear": 108,
+    "time": 111,
+    "timeDay": 198,
+    "timeWeek": 157,
+    "timeMonth": 107,
+    "timeYear": 111,
     "dailyMinutesDown": {}
   }
 ]
